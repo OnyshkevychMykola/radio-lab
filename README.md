@@ -34,3 +34,4 @@ docs/          схеми, нотатки
 | 03 | [ESP32-S3 + CC1101: SPI та ID чипа](experiments/03-cc1101-spi-id/README.md) | 4 | ✅ успішно |
 | 04 | [CC1101: приймання 433,92 МГц і RSSI](experiments/04-cc1101-rssi/README.md) | 4 | RX працює; тест з передавачем 433 МГц не проведено |
 | 05 | [CC1101: сканер частот](experiments/05-cc1101-scanner/README.md) | 4 | ✅ успішно |
+| 06 | [Вебсторінка сканера на ESP32](experiments/06-web-scanner/README.md) | 4 | ✅ успішно |
