@@ -26,6 +26,7 @@ if (-not $NoFlash) {
     if ($LASTEXITCODE) { throw "upload failed (try: hold BOOT, tap RST, release BOOT)" }
 }
 
+Start-Sleep -Seconds 2   # after upload the USB port re-enumerates; give Windows a moment
 # Enter the bootloader (works whether the sketch is running or not), then watchdog-reset into the app.
 $ErrorActionPreference = "Continue"
 & $esptool --port $Port --before default-reset --after watchdog-reset read-mac 2>&1 | Out-Null
